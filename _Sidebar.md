@@ -2,7 +2,7 @@
 * [Qu'est ce qu'un microservice ?](https://github.com/fanfansama/microservices/wiki#whats)
 * [Simple comme spring boot](https://github.com/fanfansama/microservices/wiki/simple)
 * [Modulable](https://github.com/fanfansama/microservices/wiki/simple#modulable)
-* [Quelques Features](https://github.com/fanfansama/microservices/wiki/simple#features)
+* [Quelques Features de base](https://github.com/fanfansama/microservices/wiki/simple#features)
  * [Actuator](https://github.com/fanfansama/microservices/wiki/simple#actuator)
  * [Les logs](https://github.com/fanfansama/microservices/wiki/simple#logs)
  * [DevTools](https://github.com/fanfansama/microservices/wiki/simple#devtools)
