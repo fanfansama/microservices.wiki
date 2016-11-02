@@ -8,7 +8,7 @@
  * [DevTools](https://github.com/fanfansama/microservices/wiki/simple#devtools)
  * [Les propriétés](https://github.com/fanfansama/microservices/wiki/simple#properties)
  * [et le jar se transforma en un bash](https://github.com/fanfansama/microservices/wiki/simple#bash)
-* [xxx](https://github.com/fanfansama/microservices/wiki/)
-* [xxx](https://github.com/fanfansama/microservices/wiki/)
+* [Base de données](https://github.com/fanfansama/microservices/wiki/db)
+* [Cloud](https://github.com/fanfansama/microservices/wiki/cloud)
 
 
