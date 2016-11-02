@@ -93,14 +93,16 @@ Et voilà, votre microservice a démarré.
 2016-10-01 16:39:32.428  INFO 51056 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet Engine: Apache Tomcat/8.0.20
 ```
 
-
+<a name="modulable" />
 ## Modulable
 
 Si toutefois votre serveur d'application préféré était *Jetty*, remplacé la dépendance de Tomcat par *spring-boot-starter-jetty*.
 Si vous préferez utiliser *Jersey* plutôt que Spring-MVC, remplacé la dépendance de Tomcat par *spring-boot-starter-jersey*.
 
+<a name="features" />
 ## Quelques Features indispensables
 
+<a name="actuator" />
 ### Actuator
 ```xml
 <dependency>
@@ -113,6 +115,7 @@ Actuator vous permet de monitorer et d'interagir avec votre application. Il ajou
 * des métriques sur les requêtes HTTP et sur l'état de la JVM 
 * des outils de monitoring comme *ApplicationPidFileWriter* qui créé un fichier contenant le PID de l'application.
 
+<a name="logs" />
 ### Les logs
 ```xml
 <dependency>
@@ -122,6 +125,7 @@ Actuator vous permet de monitorer et d'interagir avec votre application. Il ajou
 ```
 Spring boot vous fournira un kit complet de gestion des logs (dépendances et configuration de logback) pour aller directement en production.
 
+<a name="devtools" />
 ### DevTools
 ```xml
 <dependencies>
@@ -147,6 +151,7 @@ Spring boot vous fournira un kit complet de gestion des logs (dépendances et co
 ```
 Vous permettra le redémarage automatique de votre application à chacune des modifications de votre code ;-)
 
+<a name="properties" />
 ### Les propriétés
 
 Par exemple, prenons la configuration par défaut suivante (application.yml) :
@@ -168,6 +173,7 @@ Par contre, si nous lançons l’application avec le paramètre suivant --spring
 
 L'ensemble des propriétés sont disponibles sur l'[Appendix Spring BOOT](http://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html)
 
+<a name="bash" />
 ### et le jar se transforma en un bash
 L'idéal serait maintenant d'avoir un script de démarrage (start/stop/status) afin d'éviter les commandes *java -jar* et *kill -1*. 
 Spring a encore pensé à tout, il package votre jar avec un [lanceur](https://github.com/spring-projects/spring-boot/blob/master/spring-boot-tools/spring-boot-loader-tools/src/main/resources/org/springframework/boot/loader/tools/launch.script) !
