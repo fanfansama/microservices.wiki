@@ -1,5 +1,14 @@
-# Quelques Features pour les accés au bases de données
-voir la branche M2_db
-## spring data jpa
+# Quelques Features Avancées
+_voir la branche M2_db_
 
-## flyway
+Pour accéder à vos données, Spring boot ne vous laissera pas en reste (http://docs.spring.io/spring-boot/docs/current/reference/html/howto-data-access.html).
+
+## Accés aux données
+
+Commencer par ajouter le driver de votre base préféré, ajouter la dépendance de spring-boot-starter-data-jpa et codez !
+
+## Migration des données au démarrage
+
+Pour automatiquement, lancer les migrations de base de données de Flyway, ajouter *org.flywaydb:flyway-core* à votre pom.xml. Et fonctionne aussi bien avec liquibase en ajoutant *org.liquibase:liquibase-core*
+
+## Hatoas
