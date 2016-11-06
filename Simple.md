@@ -114,6 +114,7 @@ Actuator vous permet de monitorer et d'interagir avec votre application. Il ajou
 * des endpoints comme par exemple les informations de santé. Demarré et consulté /health (et /mappings pour la liste des autres URI disponible).
 * des métriques sur les requêtes HTTP et sur l'état de la JVM 
 * des outils de monitoring comme *ApplicationPidFileWriter* qui créé un fichier contenant le PID de l'application.
+* et si vous ne voulez pas l'exposer en REST, [Spring boot](http://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-endpoints.html) vous le permet aussi en Telnet, en JMX et en SSH...
 
 <a name="logs" />
 ### Les logs
