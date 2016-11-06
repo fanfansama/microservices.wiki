@@ -124,7 +124,7 @@ Actuator vous permet de monitorer et d'interagir avec votre application. Il ajou
     <artifactId>spring-boot-starter-logging</artifactId>
 </dependency>
 ```
-Spring boot vous fournira un kit complet de gestion des logs (dépendances et configuration de logback) pour aller directement en production.
+Spring boot vous fournira un [kit complet](http://docs.spring.io/spring-boot/docs/current/reference/html/howto-logging.html) de gestion des logs (dépendances et configuration de logback) pour aller directement en production.
 
 <a name="devtools" />
 ### DevTools
