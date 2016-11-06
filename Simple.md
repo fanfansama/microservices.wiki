@@ -96,7 +96,7 @@ Et voilà, votre microservice a démarré.
 <a name="modulable" />
 ## Modulable
 
-Si toutefois votre serveur d'application préféré était *Jetty*, remplacé la dépendance de Tomcat par *spring-boot-starter-jetty*.
+Si toutefois votre serveur d'application préféré était *Jetty*, remplacez la dépendance de Tomcat par *spring-boot-starter-jetty*.
 Si vous préferez utiliser *Jersey* plutôt que Spring-MVC, remplacé la dépendance de Tomcat par *spring-boot-starter-jersey*.
 
 <a name="features" />
