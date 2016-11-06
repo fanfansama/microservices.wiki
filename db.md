@@ -50,3 +50,6 @@ Hateoas introduit la possibilité de découvrir l'API, la permettant d'être aut
     } ]
 } 
 ```
+
+Convaincu par l'HATEOAS ? Alors suivez le [guide](https://spring.io/guides/gs/rest-hateoas/)
+ 
