@@ -8,12 +8,15 @@
  * [DevTools](https://github.com/fanfansama/microservices/wiki/simple#devtools)
  * [Les propriétés](https://github.com/fanfansama/microservices/wiki/simple#properties)
  * [et le jar se transforma en un bash](https://github.com/fanfansama/microservices/wiki/simple#bash)
-* [Base de données](https://github.com/fanfansama/microservices/wiki/db)
- * [data-jpa](https://github.com/fanfansama/microservices/wiki/db)
- * [Flyway](https://github.com/fanfansama/microservices/wiki/db)
+* [Features Avancées](https://github.com/fanfansama/microservices/wiki/db)
+ * [Accés aux données](https://github.com/fanfansama/microservices/wiki/db)
+ * [Migration des données](https://github.com/fanfansama/microservices/wiki/db)
+ * [HATEOAS](https://github.com/fanfansama/microservices/wiki/db)
 * [Cloud](https://github.com/fanfansama/microservices/wiki/cloud)
  * [Eureka](https://github.com/fanfansama/microservices/wiki/cloud#eureka)
  * [Zuul](https://github.com/fanfansama/microservices/wiki/cloud#zuul)
+
+
 
 
 
