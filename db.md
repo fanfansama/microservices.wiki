@@ -11,4 +11,9 @@ Commencer par ajouter le driver de votre base préféré, ajouter la dépendance
 
 Pour automatiquement, lancer les migrations de base de données de Flyway, ajouter *org.flywaydb:flyway-core* à votre pom.xml. Et fonctionne aussi bien avec liquibase en ajoutant *org.liquibase:liquibase-core*
 
-## Hatoas
+## HATEOAS
+
+Les Verbes HTTP (GET, POST, PUT, DELETE) n'ont plus de mystère pour vous ? Alors il est temps de passer à l'étape supérieure, le HATEOAS (abbreviation pour *Hypermedia As The Engine Of Application State*).
+ 
+![martinfowler](http://martinfowler.com/articles/images/richardsonMaturityModel/overview.png)
+<figcaption>Le modèle de maturité de Richardson mis en image par Martin Fowler</figcaption>
