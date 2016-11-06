@@ -13,7 +13,8 @@ Pour automatiquement, lancer les migrations de base de données de Flyway, ajout
 
 ## HATEOAS
 
-Les Verbes HTTP (GET, POST, PUT, DELETE) n'ont plus de mystère pour vous ? Alors il est temps de passer à l'étape supérieure, le HATEOAS (abbreviation pour *Hypermedia As The Engine Of Application State*).
+Les ressources REST, les codes et les verbes HTTP (GET, POST, PUT, DELETE) n'ont plus de mystère pour vous ? Alors il est temps de passer à l'étape supérieure, le HATEOAS (abbreviation pour *Hypermedia As The Engine Of Application State*).
  
 ![martinfowler](http://martinfowler.com/articles/images/richardsonMaturityModel/overview.png)
-<figcaption>Le modèle de maturité de Richardson mis en image par Martin Fowler</figcaption>
+_Le modèle de maturité de Richardson mis en image par Martin Fowler_
+
